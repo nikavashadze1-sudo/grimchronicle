@@ -153,4 +153,4 @@ The exact moment the Chernobyl disaster will be truly "over" is a question no sc
 
 ---
 
-*The full story of Chernobyl's cover-up is even more disturbing in detail. Watch our complete breakdown on the [GrimChronicleShow YouTube channel](https://youtube.com/@GrimChronicleShow).*
+*The full story of Chernobyl's cover-up is even more disturbing in detail. Watch our [extended Chernobyl documentary on YouTube](https://www.youtube.com/watch?v=7yfil4fRiE8).*
