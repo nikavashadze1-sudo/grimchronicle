@@ -21,6 +21,8 @@ At 10.21 p.m. on 24 December 1953, the express reached a railway bridge damaged 
 
 The recovered gifts offer a way into that loss without requiring an imagined scene inside a carriage. The historical account does not identify a recipient for every toy or parcel. Their presence is evidence of Christmas preparations; the particular hopes attached to each remain private or unknown.
 
+[Watch the Tangiwai documentary on YouTube](https://www.youtube.com/watch?v=UIwqDgzIWlk).
+
 ## Three young travellers
 
 Among the passengers were 18-year-old Ted Brett, his friend John Cockburn, 17, and John’s younger brother Douglas, 12. They joined the express at Palmerston North and took seats in its second carriage. Historian André Brett, Ted’s grandson, reconstructs their journey using personal accounts and archival material, explicitly distinguishing remembered speech from invented dialogue. [André Brett’s account of the disaster](https://andrebrett.com/2023/12/24/the-night-was-clear-and-the-weather-fine-70-years-since-the-tangiwai-railway-disaster/)
