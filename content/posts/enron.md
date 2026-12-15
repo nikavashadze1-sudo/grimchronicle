@@ -1,6 +1,7 @@
 +++
 title = "Enron: How the Biggest Corporate Fraud in History Was Hidden in Plain Sight"
 date = 2026-05-28
+lastmod = 2026-12-15
 description = "Enron was once the seventh largest company in America. Then it collapsed overnight, wiping out billions in savings and exposing one of the most audacious financial frauds ever committed. This is the full story."
 categories = ["dark-history"]
 tags = ["enron", "corporate fraud", "financial scandal", "white collar crime", "american history"]
@@ -115,19 +116,19 @@ Watkins was not terminated but her concerns were not acted upon with the urgency
 
 ---
 
-## The Collapse: A Timeline
+## Timeline of Enron's collapse
 
-**October 16, 2001**: Enron announced a third-quarter loss of $618 million and disclosed a $1.2 billion reduction in shareholder equity — the first public acknowledgment of the scale of the off-balance-sheet problems.
+The distinction between a planned restatement and a filed one mattered to investors trying to establish how much they could still rely on Enron's accounts. The [SEC's December 2001 testimony](https://www.sec.gov/newsroom/speeches-statements/121201tsrkh-testimony-recent-events-relating-enron-corporation) traces the sequence from the company's public disclosures.
 
-**October 22, 2001**: The SEC opened a formal inquiry into Enron's related-party transactions.
+| Date in 2001 | What investors learned |
+| --- | --- |
+| **October 16** | Enron announced a $1.01 billion after-tax charge. It also disclosed a separate $1.2 billion reduction in shareholders' equity in its conference call. |
+| **November 8** | Enron told the SEC it planned to restate results from 1997 through the first half of 2001. The planned corrections would reduce previously reported net income by $569 million. Investors were warned against relying on the earlier statements for those periods. |
+| **November 9 and 19** | Dynegy announced its proposed acquisition on November 9. Enron's November 19 quarterly filing warned that more debt payments would come due if the company's rating fell below investment grade. |
+| **November 28** | Rating agencies cut Enron to below investment grade. Dynegy then terminated the merger agreement. |
+| **December 2** | Enron sought Chapter 11 bankruptcy protection. |
 
-**November 8, 2001**: Enron filed a restatement of its financial results for the years **1997 through 2000**, reducing previously reported net income by a cumulative **$586 million** and increasing reported debt by approximately **$2.6 billion** through the consolidation of previously off-balance-sheet entities.
-
-**November 9, 2001**: Rival energy company **Dynegy** announced a proposed merger with Enron, structured partly as a rescue.
-
-**November 28, 2001**: Dynegy terminated the merger agreement after further deterioration in Enron's financial position became apparent, including the discovery of additional undisclosed obligations. Credit rating agencies downgraded Enron's debt to below investment grade ("junk") status on the same day — a downgrade that triggered repayment obligations on billions of dollars of debt that Enron could not meet.
-
-**December 2, 2001**: Enron filed for Chapter 11 bankruptcy protection in the Southern District of New York. At the time, it was the **largest corporate bankruptcy in U.S. history** — a record subsequently surpassed by WorldCom (2002) and later by Lehman Brothers (2008) and Washington Mutual (2008).
+The [Chernobyl timeline](/posts/chernobyl/) also follows the gap between what an institution knew and what people affected by its decisions were told.
 
 Approximately **4,000 Enron employees** were laid off within days of the bankruptcy filing in Houston alone, with total job losses across the company reaching approximately **20,000** as operations wound down.
 

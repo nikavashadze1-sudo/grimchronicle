@@ -1,6 +1,7 @@
 +++
 title = "Unit 731: The War Crimes That Went Unpunished"
 date = 2026-06-13
+lastmod = 2026-12-15
 description = "For nearly a decade, Imperial Japan operated a secret facility in occupied China where thousands of people died in biological and medical experiments. When the war ended, the men responsible didn't face a tribunal — they were given immunity."
 categories = ["dark-history"]
 tags = ["unit 731", "world war 2", "war crimes", "japan", "china", "biological weapons"]
@@ -20,6 +21,17 @@ In a sealed military compound outside Harbin, in the Japanese-occupied region of
 When Japan surrendered in August 1945, the facility's commander and senior staff did not stand trial for these acts at the **International Military Tribunal for the Far East** — the Tokyo Trials, the Pacific equivalent of Nuremberg. Instead, declassified documents released decades later confirm that American occupation authorities **granted them immunity** in exchange for the data their experiments had produced.
 
 This is the story of **Unit 731** — and of the deal that followed it.
+
+---
+
+## Timeline from surrender to the release of records
+
+- **August 1945:** As Japan faced surrender, Unit 731 personnel destroyed much of the Pingfang facility and its records. The loss of those records complicated later attempts to identify victims and establish the full toll. [National Archives historical essays](https://www.archives.gov/iwg/japanese-war-crimes)
+- **January 1946:** U.S. intelligence officials located Shiro Ishii in Japan. Over the next year they questioned him and other unit members. [National Archives historical essays](https://www.archives.gov/files/iwg/japanese-war-crimes/introductory-essays.pdf#page=103)
+- **Summer 1947:** U.S. officials discussed whether Ishii and several colleagues would be prosecuted. Records found by the National Archives' working group document the decision to forgo prosecution. [National Archives disclosure newsletter](https://www.archives.gov/files/iwg/about/disclosure-newsletter/disclosure-nov-2001.pdf#page=7)
+- **2007:** A federal working group presented its final report on the release of records concerning Nazi and Japanese war crimes. The new access gave researchers more evidence about the postwar decisions. [National Archives final report](https://www.archives.gov/iwg/reports/final-report-2007.html)
+
+The [MKULTRA records timeline](/posts/mkultra/) looks at another set of abuses against research subjects and explains how destroyed and surviving documents shaped what investigators could establish.
 
 ---
 

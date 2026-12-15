@@ -1,6 +1,7 @@
 +++
 title = "Jack the Ripper: The Case That Launched Modern Criminal Investigation"
 date = 2026-06-01
+lastmod = 2026-12-15
 description = "In the autumn of 1888, a killer stalked the fog-covered streets of Whitechapel, London. He murdered at least five women with surgical precision, sent taunting letters to police, and vanished without a trace. Over 130 years later, Jack the Ripper has never been identified."
 categories = ["true-crime"]
 tags = ["jack the ripper", "unsolved cases", "victorian crime", "london", "cold cases", "serial killers"]
@@ -20,6 +21,21 @@ In the autumn of 1888, a killer prowled the narrow, fog-covered streets of White
 More than 135 years later, Jack the Ripper remains the most famous unidentified serial killer in history. His case gave birth to modern criminal profiling, forensic investigation, and the global fascination with true crime that endures to this day.
 
 This is the full story — the victims, the crimes, the suspects, and why the case has never been solved.
+
+---
+
+## Timeline of the five Whitechapel victims
+
+| Date in 1888 | Woman found |
+| --- | --- |
+| **August 31** | Mary Ann “Polly” Nichols |
+| **September 8** | Annie Chapman |
+| **September 30** | Elizabeth Stride and Catherine Eddowes |
+| **November 9** | Mary Jane Kelly |
+
+These dates are for the five women most often grouped in the case. The connection between the letters signed “Jack the Ripper” and the murders is far less secure. The National Archives holds a documented hoax among the letters sent to police and finds no strong evidence linking the surviving letters to the murderer. [London Museum case history](https://www.londonmuseum.org.uk/collections/london-stories/jack-ripper/) · [Published chronology of the killings and letters](https://andreanini.com/wp-content/uploads/2019/10/who-wrote-the-jack-the-ripper-letters.pdf#page=7) · [The National Archives letter collection](https://www.nationalarchives.gov.uk/explore-the-collection/stories/hoax-letter-signed-by-jack-the-ripper/)
+
+The [Zodiac case](/posts/zodiac-killer/) shows a later investigation in which letters could be compared with other evidence, while the author's identity remained unresolved.
 
 ---
 

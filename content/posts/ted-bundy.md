@@ -1,6 +1,7 @@
 +++
 title = "Ted Bundy: The Mask That Fooled Everyone"
 date = 2026-06-04
+lastmod = 2026-12-15
 description = "Ted Bundy murdered at least 30 women across seven states between 1974 and 1978. He was handsome, charming, politically connected, and a law student. He was also one of the most prolific and methodical serial killers in American history. This is the full story — the crimes, the psychology, the failures, and what we actually know."
 categories = ["true-crime"]
 tags = ["ted bundy", "serial killers", "forensic psychology", "american history", "cold cases"]
@@ -24,6 +25,17 @@ That was the point.
 Bundy's primary weapon was not physical strength or tactical sophistication — though he had both. It was the gap between what people expected a serial killer to look like and what he actually looked like. He understood, intuitively and then deliberately, that social trust is a vulnerability. He exploited it with precision for years.
 
 This is the full story — documented from court records, FBI behavioral analysis, Bundy's own confessions, and the investigative failures that allowed him to kill across a continent.
+
+---
+
+## Timeline of the manhunt and arrest
+
+- **June 1977:** Bundy escaped during a court appearance in Aspen, Colorado. He was recaptured a few days later. [FBI case history](https://www.fbi.gov/news/stories/serial-killers-part-3-ted-bundys-campaign-of-terror1)
+- **December 31, 1977:** A second escape from Colorado custody started a nationwide manhunt. [FBI case history](https://www.fbi.gov/news/stories/serial-killers-part-3-ted-bundys-campaign-of-terror1)
+- **February 10, 1978:** The FBI added Bundy to its Ten Most Wanted Fugitives list and circulated identification material. [FBI case history](https://www.fbi.gov/news/stories/serial-killers-part-3-ted-bundys-campaign-of-terror1)
+- **February 15, 1978:** A Pensacola police officer stopped a stolen car and took the driver into custody. The officer did not initially know the driver's identity. The fugitive bulletin helped confirm it. [FBI case history](https://www.fbi.gov/news/stories/serial-killers-part-3-ted-bundys-campaign-of-terror1)
+
+The arrest timeline shows federal and local investigators taking different roles. In the [Zodiac case](/posts/zodiac-killer/), the FBI mainly provided laboratory support to the local agencies leading the investigation.
 
 ---
 

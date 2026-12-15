@@ -1,6 +1,7 @@
 +++
-title = "The Zodiac Killer: Everything We Know About America's Most Infamous Unmasked Murderer"
+title = "The Zodiac Killer: The Confirmed Attacks, Letters and Ciphers"
 date = 2026-05-31
+lastmod = 2026-12-15
 description = "The Zodiac Killer terrorized California in the late 1960s, sending taunting letters to police and the press. Decades later, the case remains officially unsolved. Here is everything we know."
 categories = ["true-crime"]
 tags = ["zodiac killer", "unsolved cases", "serial killers", "california", "cold cases"]
@@ -20,6 +21,16 @@ In the late 1960s, a killer stalked the roads and lovers' lanes of Northern Cali
 More than 50 years later, his identity remains officially unknown. No arrest was ever made. No conviction was ever secured. The Zodiac Killer is one of the most investigated cold cases in American history — and one of the most frustratingly unresolved.
 
 This is everything we know.
+
+---
+
+## Timeline of the attacks, letters and cipher evidence
+
+- **December 1968 to October 1969:** The accepted case chronology links five killings to attacks in Northern California. The FBI summarizes the murders and the assistance its laboratory provided to local police. [FBI case files overview](https://archives.fbi.gov/archives/news/stories/2007/march/zodiac_030207)
+- **1969:** A writer using the Zodiac name sent newspapers coded messages. Readers decoded the first cipher, which did not identify the killer. [FBI case files overview](https://archives.fbi.gov/archives/news/stories/2007/march/zodiac_030207)
+- **December 2020:** A team decoded the separate 340-character cipher. The FBI confirmed the solution. The decoded text yielded no name. [ABC News report and FBI confirmation](https://www.abc.net.au/news/2020-12-12/melbourne-mathematician-cracks-zodiac-killer-cipher/12978106)
+
+The [Jack the Ripper letters](/posts/jack-the-ripper/) illustrate how public correspondence can outlast the evidence about who wrote it. In the [Ted Bundy manhunt](/posts/ted-bundy/), the FBI played a different role, circulating identification material as police across several states looked for a known fugitive.
 
 ---
 

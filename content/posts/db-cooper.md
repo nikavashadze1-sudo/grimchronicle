@@ -1,6 +1,7 @@
 +++
 title = "D.B. Cooper: The Only Unsolved Skyjacking in American History"
 date = 2026-05-29
+lastmod = 2026-12-15
 description = "On Thanksgiving Eve 1971, a man in a business suit hijacked a Boeing 727, collected $200,000 in cash, and parachuted into a storm over the Pacific Northwest — never to be seen again. Fifty-five years later, the FBI still doesn't know who he was."
 categories = ["mysteries"]
 tags = ["db cooper", "unsolved mysteries", "skyjacking", "fbi cold cases", "1970s"]
@@ -20,6 +21,16 @@ On November 24, 1971 — the day before Thanksgiving — a man calling himself "
 He was never identified. He was never caught. Most of the $200,000 he extorted has never been recovered.
 
 It remains, to this day, the **only unsolved act of air piracy in United States history.**
+
+---
+
+## D.B. Cooper timeline and what the FBI confirmed
+
+- **November 24, 1971:** A man using the name Dan Cooper boarded Northwest Orient Flight 305 in Portland. After the aircraft landed in Seattle, he released the passengers in exchange for ransom. He disappeared after the flight left Seattle again. [FBI case history](https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking)
+- **1980:** A boy found $5,800 along the Columbia River. The bills' serial numbers matched the ransom. The find connected the money to the hijacking. How it got there remains unresolved. [FBI case history](https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking)
+- **July 12, 2016:** The FBI announced that it was moving resources assigned to the investigation to other cases. Its account still leaves Cooper's identity and fate open. [FBI case update](https://www.fbi.gov/history/cases-and-criminals/db-cooper-hijacking)
+
+The [Zodiac investigation](/posts/zodiac-killer/) offers another example of physical evidence that can authenticate an item while leaving the person behind it unidentified. At [Dyatlov Pass](/posts/dyatlov-pass/), searchers found a scene that helped establish where the hikers had been without fully explaining what happened to them.
 
 ---
 

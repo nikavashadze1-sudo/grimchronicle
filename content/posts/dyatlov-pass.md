@@ -1,6 +1,7 @@
 +++
 title = "The Dyatlov Pass Incident: Nine Hikers Dead, No Explanation That Makes Sense"
 date = 2026-05-27
+lastmod = 2026-12-15
 description = "In February 1959, nine experienced Soviet hikers died on a mountain in the Ural range under circumstances so bizarre that investigators officially concluded an 'unknown compelling force' had killed them. The case has never been fully solved."
 categories = ["mysteries"]
 tags = ["dyatlov pass", "unsolved mysteries", "soviet union", "unexplained deaths", "cold cases", "russia"]
@@ -22,6 +23,17 @@ The Soviet investigation concluded that the group had perished due to an **"unkn
 That explanation has satisfied no one in the 67 years since.
 
 The Dyatlov Pass incident is one of the most discussed, most debated, and most genuinely puzzling unexplained deaths in modern history. Here is everything we know — and everything we still don't.
+
+---
+
+## Timeline from the search to the avalanche research
+
+- **February 1–2, 1959:** The hikers pitched their tent on a slope below Kholat Syakhl. Investigators later reconstructed the final night from the group's records and the search findings. [Gaume and Puzrin's study](https://www.nature.com/articles/s43247-020-00081-8)
+- **February 26, 1959:** Searchers found the tent. They found five of the hikers in the first phase of the search and the remaining four in a ravine in May. [Timeline assembled from the case records](https://dyatlovpass.com/page.php?id=12786&language_id=1)
+- **July 2020:** A Russian prosecutorial review concluded that an avalanche was the cause. [Account of the review in Communications Earth & Environment](https://www.nature.com/articles/s43247-020-00081-8)
+- **January 2021:** Researchers demonstrated how a delayed snow slab could explain features of the scene and some injuries. Their model establishes a plausible mechanism. The actual conditions at the tent that night remain uncertain. [Published study](https://www.nature.com/articles/s43247-020-00081-8)
+
+The snow study addresses what was physically possible. The [D.B. Cooper case](/posts/db-cooper/) raises a similar question about how far investigators can reconstruct what happened from the evidence left behind.
 
 ---
 

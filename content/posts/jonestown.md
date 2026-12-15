@@ -1,7 +1,8 @@
 +++
-title = "Jonestown: How One Man Convinced 900 People to Die"
+title = "Jonestown: How the Peoples Temple Massacre Unfolded"
 date = 2026-06-02
-description = "On November 18, 1978, 918 people died in the jungles of Guyana in the largest mass death of American civilians in history until September 11, 2001. Most drank poison willingly. This is the full story of Jim Jones, the Peoples Temple, and what really happened at Jonestown."
+lastmod = 2026-12-15
+description = "On November 18, 1978, 918 people died at three sites in Guyana. Follow the Peoples Temple case from Leo Ryan's visit to the investigation and the questions left by the surviving record."
 categories = ["dark-history"]
 tags = ["jonestown", "jim jones", "peoples temple", "mass suicide", "cult", "guyana", "american history"]
 author = "Grim Chronicle"
@@ -15,15 +16,24 @@ draft = false
     relative = false
 +++
 
-On November 18, 1978, in a remote jungle clearing in the South American nation of Guyana, 918 people died.
-
-Most of them drank cyanide-laced punch willingly. Parents gave it to their children first. Nurses administered it to infants with syringes. People who hesitated were injected by force. A few tried to flee into the jungle and were shot.
+On November 18, 1978, 918 people died across three sites in Guyana, including 909 at Jonestown. Children were among those killed. Evidence of coercion and the limits of the forensic record complicate any attempt to establish how individual adults died. [San Diego State University death records](https://jonestown.sdsu.edu/?post_type=who_died) · [Forensic review of the case](https://www.mdpi.com/2673-6756/6/2/48)
 
 It was the largest mass death of American civilians in history — a record that stood until September 11, 2001.
 
 The man responsible was James Warren Jones — a charismatic preacher from Indiana who had built one of the most powerful and politically connected religious organizations in American history. By the time his followers died in the jungle, they had been isolated, psychologically dismantled, and conditioned over years to believe that death was a revolutionary act.
 
 Understanding how it happened requires understanding not just Jim Jones — but the world that made him possible.
+
+---
+
+## Timeline of the delegation visit and investigation
+
+- **November 14, 1978:** U.S. Congressman Leo Ryan's delegation arrived in Guyana to investigate reports of abuse at the Peoples Temple settlement. [FBI case history](https://www.fbi.gov/history/cases-and-criminals/jonestown)
+- **November 17:** The delegation reached Jonestown. An FBI interview records that a resident passed a note asking for help leaving. [FBI witness interview](https://vault.fbi.gov/Jonestown/Jonestown%20%28RYMUR%29%20Summary%20Part%2003%20%28Final%29/#page=105)
+- **November 18:** Ryan and four others were killed at Port Kaituma airstrip. Across the three sites, 918 people died that day, including 909 at Jonestown and four in Georgetown. [San Diego State University death records](https://jonestown.sdsu.edu/?post_type=who_died)
+- **December 1, 1986:** A U.S. jury convicted Peoples Temple member Larry Layton for his role in the attack on the delegation. The verdict answered a narrower legal question than the accounts of what happened at the settlement. [FBI case record](https://vault.fbi.gov/Jonestown/Jonestown%20Part%2055#page=83)
+
+The [Tangiwai account](/posts/tangiwai-christmas-train-disaster-1953/) likewise follows named witnesses and survivors to distinguish what they saw from what was reconstructed later.
 
 ---
 
@@ -153,7 +163,7 @@ The entire process took approximately 45 minutes.
 
 ## The Aftermath
 
-When Guyanese Defense Force soldiers and American officials arrived at Jonestown the following day, they found 909 bodies. Combined with the five killed at the airstrip, the total death toll was 918 — revised to 918 in final counts, though some records cite 909 or 913 depending on the counting methodology.
+After recovery and identification, the total for November 18 reached 918. That includes 909 people at Jonestown, five at the airstrip and four in Georgetown. Earlier counts changed as more victims were located and identified. [Jonestown Institute's account of the death toll](https://jonestown.sdsu.edu/?page_id=68414)
 
 276 of the dead were children.
 
@@ -219,7 +229,7 @@ The lessons of Jonestown are not about cults. They are about how power works —
 
 - **Date:** November 18, 1978
 - **Location:** Jonestown, Guyana (near Port Kaituma)
-- **Total deaths:** 918 (909 in Jonestown, 5 at Port Kaituma airstrip, 4 later deaths)
+- **Total deaths:** 918 (909 in Jonestown, 5 at Port Kaituma airstrip, 4 in Georgetown)
 - **Children killed:** 276
 - **Congressman killed:** Leo Ryan — only sitting U.S. congressman killed in line of duty
 - **Poison used:** Flavor Aid laced with cyanide, Valium, Phenergan, chloral hydrate

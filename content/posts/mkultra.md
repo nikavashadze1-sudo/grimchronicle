@@ -1,6 +1,7 @@
 +++
 title = "MKULTRA: The CIA's Secret Mind Control Program That Actually Happened"
 date = 2026-06-03
+lastmod = 2026-12-15
 description = "For over two decades, the CIA ran a covert program of human experimentation involving LSD, hypnosis, torture, and psychological manipulation on unwitting subjects. This is the full story of MKULTRA — documented, declassified, and more disturbing than most fiction."
 categories = ["dark-history"]
 tags = ["mkultra", "cia", "mind control", "cold war", "human experimentation", "american history", "government conspiracy"]
@@ -22,6 +23,17 @@ The program was called MKULTRA.
 It was not a conspiracy theory. It was confirmed by declassified government documents, congressional testimony, and a presidential commission. The CIA director who ordered the destruction of most of the program's files — in direct anticipation of congressional investigation — was never prosecuted.
 
 This is the full story, documented from primary sources.
+
+---
+
+## Timeline of the surviving MKULTRA record
+
+- **1953:** The CIA approved MKULTRA. A later account entered in the Senate record says the project ran from 1953 to 1964 and that some Americans were tested without their knowledge. [Senate hearing, Appendix B](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-hearings-95mkultra.pdf)
+- **1963:** The CIA inspector general reviewed the project. That internal report became a major source for congressional investigators because so much of the underlying record was later lost. [Senate hearing, Appendix A](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-hearings-95mkultra.pdf)
+- **January 1973:** Program records were destroyed on the instructions of then-CIA Director Richard Helms, according to the congressional record. [Senate hearing, opening statements](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-hearings-95mkultra.pdf#page=5)
+- **August 3, 1977:** Two Senate committees held a public hearing after CIA staff found financial records filed separately from the destroyed program files. The surviving accounts documented previously unknown activity and still left gaps in who was affected. [Senate hearing transcript](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-hearings-95mkultra.pdf#page=5)
+
+The [Unit 731 archive timeline](/posts/unit-731/) traces a different history of human experimentation and shows how government records changed the public understanding of who escaped prosecution. The [Jonestown investigation](/posts/jonestown/) is another example of investigators relying on survivors' accounts alongside an incomplete record.
 
 ---
 
