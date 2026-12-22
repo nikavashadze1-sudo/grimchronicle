@@ -8,6 +8,11 @@ tags = ["Dark History", "Balvano", "Italy", "World War II", "Railway Disasters",
 author = "Grim Chronicle"
 showToc = true
 draft = false
+[cover]
+image = "/images/balvano-train-disaster-1944.jpg"
+alt = "Platform, railway tracks and blue Balvano sign at Balvano-Ricigliano station"
+caption = "Balvano-Ricigliano station in March 2023. Train 8017 made its last stop here before entering the Galleria delle Armi farther up the line. Photo by [Francesco Belletta](https://commons.wikimedia.org/wiki/File:Balvano_FS.jpg)."
+relative = false
 +++
 
 Early on 3 March 1944, freight train 8017 stalled inside the Galleria delle Armi near Balvano, in southern Italy. Hundreds of people were riding in its wagons. Smoke from the steam locomotives accumulated in the tunnel, and carbon monoxide killed hundreds of riders and railway workers. Six days later the Italian communications minister reported **517 dead**. The recovery report attached to the same cabinet minutes recorded different numbers, and the exact death toll remains uncertain. [Rai Cultura](https://www.raicultura.it/storia/accadde-oggi/La-piu-grave-sciagura-ferroviaria-della-storia-dItalia--2a0d045b-b31a-40b3-9401-18c5ee9bd5ab.html) · [Italian cabinet minutes and recovery report](https://www.trenidicarta.it/treno8017/19440309consiglio.html)
